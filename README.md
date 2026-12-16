@@ -1,6 +1,23 @@
-# Hi, I'm Soumi 👋
+# Hi, I'm Soumi Nath
 
-### Biomedical Science & Engineering × Data Analytics × Machine Learning
+**Indian Institute of Technology Guwahati**
 
-I enjoy turning **healthcare and business data into meaningful insights**
-through analytics, visualization, and machine learning.
+
+### Product Management | Business Analytics | Product Strategy
+
+Currently pursuing M.Tech in Biomedical Science and Engineering at IIT Guwahati.
+
+Passionate about solving customer problems, designing user-centric products, and translating data-driven insights into actionable business strategies.
+
+### Areas of Interest
+
+Product Management · Product Analytics · Business Strategy · Market Research · Customer Experience · Growth & Monetization
+
+### Skills & Tools
+
+- **Product:** Product Strategy, User Research, Prototyping, Competitive Analysis
+- **Business:** Market Research, Go-to-Market Strategy, Customer Segmentation
+- **Analytics:** SQL, Python, Power BI, Excel
+- **Tools:** Figma, Jira, Canva
+
+Product Management | Associate Product Manager | Product Analyst | Business Analyst
