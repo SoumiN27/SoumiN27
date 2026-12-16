@@ -4,9 +4,6 @@
 
 
 ### Product Management | Business Analytics | Product Strategy
-
-Currently pursuing M.Tech in Biomedical Science and Engineering at IIT Guwahati.
-
 Passionate about solving customer problems, designing user-centric products, and translating data-driven insights into actionable business strategies.
 
 ### Areas of Interest
